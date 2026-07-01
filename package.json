@@ -1,0 +1,17 @@
+{
+  "name": "playwright-typescript-learning",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation testing",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "typescript": "^5.6.0"
+  }
+}
